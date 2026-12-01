@@ -1,0 +1,24 @@
+# ---------------------------------------------------------------------------
+# Code only. Library data, sampling plans and drawn samples stay out: the plans
+# record the absolute path and the per-source row counts of the library they
+# were built from, and the source catalogues have their own licences.
+# ---------------------------------------------------------------------------
+*.parquet
+sampling_plan*.json
+sampled/
+samples/
+plans/
+
+# Figures and summaries generated from the above
+*.png
+*.csv
+
+# Caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Editor / OS noise
+*.bak
+*.bak_*
+.DS_Store

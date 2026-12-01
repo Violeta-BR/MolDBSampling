@@ -1,0 +1,5 @@
+# CPU only. pyarrow does the streaming reads; matplotlib is only for the plots.
+numpy>=1.24
+pandas>=2.0
+pyarrow>=12.0
+matplotlib>=3.7
